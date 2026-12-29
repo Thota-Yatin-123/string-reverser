@@ -1,32 +1,36 @@
 # String Reverser
 
-A simple Java console application that reverses a user-provided string by iterating through each character and building the reversed result.
+A simple Java console program that reverses a string entered by the user.
 
-## About
+## How It Works
 
-This project was built while learning Java fundamentals. It focuses on string manipulation, loops, character handling, and user input by implementing a program that reverses any given string.
+1. Enter a line of text.
+2. The program reads each character from left to right.
+3. Each character is added to the beginning of a new string, producing the reversed result.
 
-## Features
+## Requirements
 
-- Accepts a string input from the user
-- Displays the original string
-- Reverses the string character by character
-- Displays the reversed output
+- Java Development Kit (JDK)
 
-## Tech Used
+## Compile and Run
 
-- Java
+```bash
+git clone https://github.com/Thota-Yatin-123/string-reverser.git
+cd string-reverser
+javac StringReverser.java
+java StringReverser
+```
 
-## What I Learned
+## Concepts Practised
 
-Through this project I practiced:
+- Reading a full line with `Scanner.nextLine()`
+- String indexing with `charAt()`
+- `String.length()` and `while` loops
+- String concatenation
 
-- Taking string input using `Scanner`
-- Working with strings in Java
-- Using `charAt()` to access individual characters
-- Using `String.length()`
-- Building strings using loops
-- Understanding string concatenation
+## Implementation Note
+
+The program builds the reversed string through repeated concatenation. This keeps the implementation straightforward for a small exercise, though a `StringBuilder` would be more efficient for much longer inputs.
 
 ## Author
 
